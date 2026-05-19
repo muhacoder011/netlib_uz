@@ -1,0 +1,6 @@
+{
+  "name": "Netlib Digital Portal",
+  "description": "Netlib - o'quvchilar va o'qituvchilar uchun zamonaviy ta'lim portali. O'quvchilar o'z natijalarini ko'rishi va dars jadvali bilan tanishishi mumkin.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
